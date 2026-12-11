@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud"></header>
+  <div id="banner" class="hidden"></div>
+  <main>
+    <section id="map-wrap">
+      <div id="map" aria-label="Mountain pass map"></div>
+      <div id="map-caption">The pass, nine regions deep. <span class="legend"><span class="c-player">@</span> you · <span class="c-cache">!</span> gear · <span class="c-target">$</span> quest · <span class="c-exit">&gt;</span> deeper · <span class="c-exit">&lt;</span> back</span></div>
+    </section>
+    <aside id="side">
+      <div class="panel" id="panel-quest"></div>
+      <div class="panel" id="panel-gear"></div>
+      <div class="panel" id="panel-encounter"></div>
+      <div class="panel" id="panel-log"></div>
+    </aside>
+  </main>
+  <footer id="controls">SEED FALCON-97 · hjkl / arrows move · A attack · S shove · T toss food · G take · . wait · ? help — ASCII only · make.fun</footer>
+</div>
+<div id="title-screen" class="overlay"></div>
+<div id="end-screen" class="overlay hidden"></div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

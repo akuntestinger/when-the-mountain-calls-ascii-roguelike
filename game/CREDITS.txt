@@ -1,0 +1,6 @@
+When the Mountain Calls — credits
+===================================
+An original ASCII roguelike, built for make.fun.
+Art: ASCII only — no external art packs were used, so there is nothing
+to credit. Every glyph on screen is drawn by the game's own code.
+Libraries: none. The game is plain HTML, CSS and JavaScript.

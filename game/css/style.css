@@ -1,0 +1,70 @@
+/* All styling: palette, glyph sizes, panel layout. Glyphs are 20px so the
+   map stays legible when a screenshot is shrunk to thumbnail size. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; overflow-x: hidden; background: #0a0e16; color: #d7e0ec; font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; }
+#app { width: 1280px; max-width: 100%; margin: 0 auto; padding: 4px 12px 2px; }
+.hidden { display: none !important; }
+
+#hud { display: flex; gap: 18px; align-items: baseline; padding: 4px 2px 6px; border-bottom: 2px solid #26324a; font-size: 15px; flex-wrap: wrap; }
+.hud-title { font-size: 20px; font-weight: 800; color: #ffd27f; letter-spacing: 1px; }
+#hud b { color: #9fd8ff; }
+
+#banner { margin-top: 6px; padding: 6px 10px; background: #5a2b12; color: #ffd27f; font-weight: 800; font-size: 17px; letter-spacing: 2px; text-align: center; border: 1px solid #ffd27f; }
+
+main { display: flex; gap: 12px; margin-top: 8px; }
+#map-wrap { flex: 0 0 auto; }
+#map { background: #05070c; border: 1px solid #26324a; padding: 6px; font-size: 20px; line-height: 20px; letter-spacing: 0; }
+.mrow { white-space: pre; height: 20px; }
+.mrow span { display: inline-block; width: 20px; text-align: center; }
+#map-caption { margin-top: 4px; font-size: 13px; color: #8fa1b8; }
+.legend span { font-weight: 700; }
+
+#side { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.panel { background: #111a2a; border: 1px solid #26324a; padding: 6px 10px; }
+.panel h2 { margin: 0 0 4px; font-size: 15px; color: #ffd27f; letter-spacing: 1px; }
+.panel p { margin: 3px 0; font-size: 14px; line-height: 1.45; }
+.quest-intro { color: #d7e0ec; }
+.clue { color: #9fd8ff; font-size: 15px !important; font-weight: 700; }
+.clue-sub, .dim { color: #8fa1b8; font-size: 13px !important; }
+.region-note { color: #c9a86a; }
+.warn { color: #ff9d5c; font-weight: 700; }
+.telegraph { color: #ff8a7a; font-weight: 800; font-size: 15px !important; }
+.choices { list-style: none; margin: 4px 0; padding: 0; }
+.choices li { margin: 5px 0; font-size: 13px; line-height: 1.35; }
+.choices b { color: #ffd27f; background: #26324a; padding: 0 6px; margin-right: 4px; }
+#panel-log p { font-size: 13px; margin: 2px 0; color: #b9c6d6; }
+#panel-log p:last-child { color: #ffffff; font-weight: 700; }
+
+#controls { margin-top: 4px; padding: 4px 2px; border-top: 2px solid #26324a; font-size: 13px; color: #8fa1b8; text-align: center; }
+
+/* Map glyph colours */
+.c-wall { color: #5b6b7f; }
+.c-floor { color: #3a4556; }
+.c-scree { color: #8a7a55; }
+.c-ice { color: #7fc4e8; }
+.c-slope { color: #b08a5a; }
+.c-bridge { color: #c9a86a; }
+.c-pine { color: #4f9d5d; }
+.c-rubble { color: #8a7a55; }
+.c-cairn { color: #ffd27f; }
+.c-chasm { color: #16233a; background: #16233a; }
+.c-exit { color: #ffd27f; font-weight: 800; }
+.c-cache { color: #ffd27f; font-weight: 800; }
+.c-target { color: #ffd700; font-weight: 800; }
+.c-corpse { color: #8a4a4a; }
+.c-player { color: #ffd700; font-weight: 800; background: #2a2118; }
+.c-goat { color: #c9a86a; font-weight: 700; }
+.c-bear { color: #b0713c; font-weight: 700; }
+.c-wisp { color: #b7e6ff; font-weight: 700; }
+.c-bandit { color: #d06a6a; font-weight: 700; }
+.c-imp { color: #9fd08a; font-weight: 700; }
+.c-beast { color: #ff5a5a; font-weight: 800; }
+.c-guide { color: #7fe0a0; font-weight: 800; }
+
+/* Overlays: title and run-end screens */
+.overlay { position: fixed; inset: 0; background: rgba(5, 7, 12, 0.92); display: flex; align-items: center; justify-content: center; z-index: 10; }
+.overlay-card { width: 760px; max-width: 92vw; background: #111a2a; border: 2px solid #ffd27f; padding: 28px 34px; text-align: center; }
+.overlay-card h1 { margin: 0 0 10px; font-size: 34px; color: #ffd27f; letter-spacing: 2px; }
+.overlay-card p { font-size: 16px; line-height: 1.6; margin: 8px 0; }
+.overlay-card .tagline { color: #9fd8ff; font-weight: 700; letter-spacing: 1px; }
+.overlay-card .end-cause { color: #ff8a7a; font-weight: 800; font-size: 19px; }
